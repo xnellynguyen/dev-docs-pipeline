@@ -11,6 +11,8 @@
 - Local checks: 13 Node tests and one Python PDF-rendering test pass, including separation of library content from machine metadata.
 - New-repository verification: [48593224245](https://github.com/xnellynguyen/dev-docs-pipeline/actions/runs/48593224245) successfully processed both registered projects and advanced documentation-only checkpoints without new learning chapters.
 - Consolidated four overlapping setup entries into two notes, retaining their original dates, code releases, and source snapshots. The separate library now has 12 tracked files and three logical documents; the original 11-page study guide remains byte-for-byte unchanged.
+- Retired the old library-hosted source keys, Actions secrets, and Google federation trust. Only the new engine retains scheduler access.
+- Final cutover check: [48595676986](https://github.com/xnellynguyen/dev-docs-pipeline/actions/runs/48595676986) passed all checks and processed both projects successfully after the old access was removed. The reading library remained at 12 files with no repeated setup chapters.
 
 ## 2026-12-10 - centralized pipeline and learning journal
 
