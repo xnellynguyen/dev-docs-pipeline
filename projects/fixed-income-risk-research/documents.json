@@ -1,0 +1,51 @@
+{
+  "repository": "xnellynguyen/fixed-income-risk-research",
+  "documents": [
+    {
+      "title": "Fixed-Income Study Guide and Cheat Sheet",
+      "date": "2026-12-10",
+      "codeVersion": "1.0.0",
+      "codeCommit": "9b8a593155848175ad54648c2a546fba4d33534e",
+      "file": "2026-12-10_fixed-income-study-guide_v1.0.0_9b8a593.pdf",
+      "kind": "study-guide",
+      "topics": [
+        "Bond mechanics and present value",
+        "Annual and semiannual pricing",
+        "Duration and DV01",
+        "Convexity and full repricing",
+        "Portfolio aggregation and hedging",
+        "Yield curves and hypothetical Fed scenarios",
+        "OTC markets, swaps, and dealer hedging"
+      ]
+    },
+    {
+      "title": "Code-Based Learning: Fixed-Income Risk",
+      "date": "2026-12-10",
+      "codeVersion": "1.0.0",
+      "codeCommit": "9b8a593155848175ad54648c2a546fba4d33534e",
+      "file": "journal/2026-12-10_learning-journal_v1.0.0_9b8a593.md",
+      "pdf": "journal/2026-12-10_learning-journal_v1.0.0_9b8a593.pdf",
+      "kind": "learning-journal",
+      "topics": [
+        "Understanding Yield Sensitivity",
+        "Portfolio Aggregation",
+        "Hedging Mechanics",
+        "Verification and Limits"
+      ]
+    },
+    {
+      "title": "Learning Journal: Fixed-Income Risk Research",
+      "date": "2026-12-10",
+      "codeVersion": "1.0.0",
+      "codeCommit": "0c22cfbcef6a6a7991872d39a51adf742326b3c6",
+      "file": "journal/2026-12-10_learning-journal_v1.0.0_0c22cfb.md",
+      "pdf": "journal/2026-12-10_learning-journal_v1.0.0_0c22cfb.pdf",
+      "kind": "learning-journal",
+      "topics": [
+        "Understanding Yield Sensitivity and DV01",
+        "Portfolio Aggregation and Hedging",
+        "Verification and Limits"
+      ]
+    }
+  ]
+}

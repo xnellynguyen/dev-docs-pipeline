@@ -1,0 +1,29 @@
+{
+  "owner": "xnellynguyen",
+  "timeZone": "America/New_York",
+  "sources": [
+    {
+      "repository": "xnellynguyen/fixed-income-risk-research",
+      "branch": "main",
+      "secret": "DOCS_SOURCE_FIXED_INCOME_RISK_RESEARCH_4F5969B6",
+      "deployKeyId": 172793533,
+      "documentation": [
+        "docs/methodology.md"
+      ]
+    },
+    {
+      "repository": "xnellynguyen/nellyhub",
+      "branch": "main",
+      "secret": "DOCS_SOURCE_NELLYHUB_E2B93C9F",
+      "deployKeyId": 172793541,
+      "documentation": [
+        "nellyhub-gcp/README.md",
+        "nellyhub-ai/README.md",
+        "next-rep/README.md"
+      ]
+    }
+  ],
+  "resourcesRepository": "xnellynguyen/docs-resources",
+  "pipelineRepository": "xnellynguyen/dev-docs-pipeline",
+  "resourcesDeployKeyId": 172793514
+}

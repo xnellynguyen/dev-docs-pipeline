@@ -1,0 +1,34 @@
+{
+  "repository": "xnellynguyen/nellyhub",
+  "documents": [
+    {
+      "title": "Learning NellyHub Automation",
+      "date": "2026-12-10",
+      "codeVersion": "unversioned",
+      "codeCommit": "972621ed42050b5d79ecd314947e77b27324df29",
+      "file": "journal/2026-12-10_learning-journal_vunversioned_972621e.md",
+      "pdf": "journal/2026-12-10_learning-journal_vunversioned_972621e.pdf",
+      "kind": "learning-journal",
+      "topics": [
+        "Documentation Pipeline",
+        "Deployment Workflows",
+        "Verification and Limits",
+        "Practice"
+      ]
+    },
+    {
+      "title": "Application-wide Scope and Deployment",
+      "date": "2026-12-10",
+      "codeVersion": "unversioned",
+      "codeCommit": "40070a598ed2ed33827046c38a4e1f63232db0b0",
+      "file": "journal/2026-12-10_learning-journal_vunversioned_40070a5.md",
+      "pdf": "journal/2026-12-10_learning-journal_vunversioned_40070a5.pdf",
+      "kind": "learning-journal",
+      "topics": [
+        "Repository Identity",
+        "Deployment Boundaries",
+        "Verification and Integrity"
+      ]
+    }
+  ]
+}
