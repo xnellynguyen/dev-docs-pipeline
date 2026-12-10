@@ -2,32 +2,45 @@
   "repository": "xnellynguyen/nellyhub",
   "documents": [
     {
-      "title": "Learning NellyHub Automation",
-      "date": "2026-12-10",
-      "codeVersion": "unversioned",
-      "codeCommit": "972621ed42050b5d79ecd314947e77b27324df29",
-      "file": "journal/2026-12-10_learning-journal_vunversioned_972621e.md",
-      "pdf": "journal/2026-12-10_learning-journal_vunversioned_972621e.pdf",
-      "kind": "learning-journal",
-      "topics": [
-        "Documentation Pipeline",
-        "Deployment Workflows",
-        "Verification and Limits",
-        "Practice"
-      ]
-    },
-    {
-      "title": "Application-wide Scope and Deployment",
+      "title": "NellyHub Documentation and Deployment Notes",
       "date": "2026-12-10",
       "codeVersion": "unversioned",
       "codeCommit": "40070a598ed2ed33827046c38a4e1f63232db0b0",
-      "file": "journal/2026-12-10_learning-journal_vunversioned_40070a5.md",
-      "pdf": "journal/2026-12-10_learning-journal_vunversioned_40070a5.pdf",
-      "kind": "learning-journal",
+      "file": "journal/2026-12-10_nellyhub-documentation-setup_code-40070a5.md",
+      "pdf": "journal/2026-12-10_nellyhub-documentation-setup_code-40070a5.pdf",
+      "kind": "setup-summary",
       "topics": [
-        "Repository Identity",
-        "Deployment Boundaries",
-        "Verification and Integrity"
+        "Recorded source versions",
+        "Repository scope",
+        "Deployment and app journal",
+        "Shared documentation engine",
+        "Verification and practice"
+      ],
+      "sourceSnapshots": [
+        {
+          "date": "2026-12-10",
+          "codeVersion": "unversioned",
+          "codeCommit": "972621ed42050b5d79ecd314947e77b27324df29"
+        },
+        {
+          "date": "2026-12-10",
+          "codeVersion": "unversioned",
+          "codeCommit": "40070a598ed2ed33827046c38a4e1f63232db0b0"
+        }
+      ],
+      "consolidatedFrom": [
+        {
+          "file": "journal/2026-12-10_learning-journal_vunversioned_972621e.md",
+          "date": "2026-12-10",
+          "codeVersion": "unversioned",
+          "codeCommit": "972621ed42050b5d79ecd314947e77b27324df29"
+        },
+        {
+          "file": "journal/2026-12-10_learning-journal_vunversioned_40070a5.md",
+          "date": "2026-12-10",
+          "codeVersion": "unversioned",
+          "codeCommit": "40070a598ed2ed33827046c38a4e1f63232db0b0"
+        }
       ]
     }
   ]

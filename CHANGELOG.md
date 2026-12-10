@@ -9,6 +9,8 @@
 - Preserved the single 00:15 America/New_York schedule and the existing source checkpoints.
 - Updated source-project pointers and reusable personal defaults to the new location.
 - Local checks: 13 Node tests and one Python PDF-rendering test pass, including separation of library content from machine metadata.
+- New-repository verification: [48593224245](https://github.com/xnellynguyen/dev-docs-pipeline/actions/runs/48593224245) successfully processed both registered projects and advanced documentation-only checkpoints without new learning chapters.
+- Consolidated four overlapping setup entries into two notes, retaining their original dates, code releases, and source snapshots. The separate library now has 12 tracked files and three logical documents; the original 11-page study guide remains byte-for-byte unchanged.
 
 ## 2026-12-10 - centralized pipeline and learning journal
 

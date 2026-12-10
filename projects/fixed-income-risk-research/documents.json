@@ -19,32 +19,45 @@
       ]
     },
     {
-      "title": "Code-Based Learning: Fixed-Income Risk",
-      "date": "2026-12-10",
-      "codeVersion": "1.0.0",
-      "codeCommit": "9b8a593155848175ad54648c2a546fba4d33534e",
-      "file": "journal/2026-12-10_learning-journal_v1.0.0_9b8a593.md",
-      "pdf": "journal/2026-12-10_learning-journal_v1.0.0_9b8a593.pdf",
-      "kind": "learning-journal",
-      "topics": [
-        "Understanding Yield Sensitivity",
-        "Portfolio Aggregation",
-        "Hedging Mechanics",
-        "Verification and Limits"
-      ]
-    },
-    {
-      "title": "Learning Journal: Fixed-Income Risk Research",
+      "title": "Fixed-Income Learning Baseline",
       "date": "2026-12-10",
       "codeVersion": "1.0.0",
       "codeCommit": "0c22cfbcef6a6a7991872d39a51adf742326b3c6",
-      "file": "journal/2026-12-10_learning-journal_v1.0.0_0c22cfb.md",
-      "pdf": "journal/2026-12-10_learning-journal_v1.0.0_0c22cfb.pdf",
-      "kind": "learning-journal",
+      "file": "journal/2026-12-10_fixed-income-learning-baseline_v1.0.0_0c22cfb.md",
+      "pdf": "journal/2026-12-10_fixed-income-learning-baseline_v1.0.0_0c22cfb.pdf",
+      "kind": "setup-summary",
       "topics": [
-        "Understanding Yield Sensitivity and DV01",
-        "Portfolio Aggregation and Hedging",
-        "Verification and Limits"
+        "Recorded source versions",
+        "Pricing and yield sensitivity",
+        "Portfolio risk and hedging",
+        "Verification and limits",
+        "What to study next"
+      ],
+      "sourceSnapshots": [
+        {
+          "date": "2026-12-10",
+          "codeVersion": "1.0.0",
+          "codeCommit": "9b8a593155848175ad54648c2a546fba4d33534e"
+        },
+        {
+          "date": "2026-12-10",
+          "codeVersion": "1.0.0",
+          "codeCommit": "0c22cfbcef6a6a7991872d39a51adf742326b3c6"
+        }
+      ],
+      "consolidatedFrom": [
+        {
+          "file": "journal/2026-12-10_learning-journal_v1.0.0_9b8a593.md",
+          "date": "2026-12-10",
+          "codeVersion": "1.0.0",
+          "codeCommit": "9b8a593155848175ad54648c2a546fba4d33534e"
+        },
+        {
+          "file": "journal/2026-12-10_learning-journal_v1.0.0_0c22cfb.md",
+          "date": "2026-12-10",
+          "codeVersion": "1.0.0",
+          "codeCommit": "0c22cfbcef6a6a7991872d39a51adf742326b3c6"
+        }
       ]
     }
   ]
